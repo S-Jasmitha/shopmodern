@@ -1,0 +1,6 @@
+{
+  "name": "ShopModern",
+  "description": "A premium retail e-commerce experience and enterprise manager dashboard showcasing curated modern tech, focus gear, and lifestyle products.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
